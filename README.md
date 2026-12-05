@@ -16,6 +16,15 @@ carefully gated coupling to steady-state process simulators.
 > numerical, source-domain and release gates before they are used in DWSIM,
 > process optimization, TEA/LCA or machine-learning datasets.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [Why this repository exists](#why-this-repository-exists) · [Main capabilities](#main-capabilities)
+- **Getting started** · [Installation](#installation) · [Three-minute smoke test](#three-minute-smoke-test)
+- **Evidence and limitations** · [Validation status](#validation-status) · [Tests](#tests)
+- **License and citation** · [Data and copyright](#data-and-copyright) · [Citation](#citation) · [License](#license)
+<!-- readme-navigation:end -->
+
 ## Why this repository exists
 
 Steady-state process simulators usually represent PSA as a component splitter.
